@@ -20,9 +20,10 @@ Consulta la documentación para instrucciones detalladas sobre cómo utilizar el
 ## Requisitos
 - Python 3.7+ (o según la tecnología utilizada)
 - Librerías necesarias en `requirements.txt`
+- No hay librerias necesarias 
 
 ## Contribuciones
-Las contribuciones son bienvenidas. Por favor, crear una rama para cambios significativos.
+Las contribuciones son bienvenidas. Por favor, crear una rama para cambios significativos. Y en especial de diseños HTML y CSS.
 
 ## Licencia
 Este proyecto está bajo licencia MIT.
