@@ -1,4 +1,4 @@
-print("Inserte las 4 notas sacadas en el primer semestre de la materia de Programación I")
+print("Inserte las 4 notas sacadas en el primer semestre de la materia de Programación I en el 2026")
 nota1 = float(input())
 nota2 = float(input())
 nota3 = float(input())
