@@ -1,7 +1,7 @@
 # Proyecto de Promedios
 
 ## Descripción
-Sistema para calcular y gestionar promedios académicos o de cualquier conjunto de calificaciones.
+Sistema para calcular y gestionar promedios académicos o de cualquier conjunto de  4 calificaciones.
 
 ## Características
 - Cálculo automático de promedios
